@@ -1,0 +1,7 @@
+{
+  "name": "base",
+  "description": "Базовый набор скилов и хуков: коммиты, PR, тесты, защита от утечек",
+  "author": { "name": "Nazar" },
+  "repository": "https://github.com/Raznaz/claude-plugins",
+  "license": "MIT"
+}
