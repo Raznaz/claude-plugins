@@ -1,15 +1,15 @@
-# base
+# raznaz-base
 
-Нужны `jq` и `git`; `gh` — для `/base:pr-create`. Уведомления работают только на macOS.
+Нужны `jq` и `git`; `gh` — для `/raznaz-base:pr-create`. Уведомления работают только на macOS.
 
 ## Скилы
 
 | Скил | Что делает |
 |---|---|
-| `/base:git-commit` | коммит по Conventional Commits, без push |
-| `/base:pr-create` | push ветки и pull request |
-| `/base:write-tests <файл>` | тесты для указанного файла |
-| `/base:feature <название>` | описание задачи по шаблону |
+| `/raznaz-base:git-commit` | коммит по Conventional Commits, без push |
+| `/raznaz-base:pr-create` | push ветки и pull request |
+| `/raznaz-base:write-tests <файл>` | тесты для указанного файла |
+| `/raznaz-base:feature <название>` | описание задачи по шаблону |
 
 ## Хуки
 

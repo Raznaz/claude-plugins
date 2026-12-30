@@ -1,19 +1,19 @@
 # claude-plugins
 
-Маркетплейс `raznaz` с плагином [`base`](plugins/base/README.md) для Claude Code.
+Маркетплейс `raznaz` с плагином [`raznaz-base`](plugins/base/README.md) для Claude Code.
 
 ## Установка
 
 ```bash
 claude plugin marketplace add Raznaz/claude-plugins
-claude plugin install base@raznaz
+claude plugin install raznaz-base@raznaz
 ```
 
 ## Обновление
 
 ```bash
 claude plugin marketplace update raznaz
-claude plugin update base@raznaz
+claude plugin update raznaz-base@raznaz
 ```
 
 ## Разработка

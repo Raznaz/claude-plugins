@@ -1,8 +1,8 @@
 {
   "name": "raznaz",
-  "description": "Базовые скилы и хуки для Claude Code",
+  "description": "Base skills and hooks for Claude Code",
   "owner": { "name": "Nazar" },
   "plugins": [
-    { "name": "base", "source": "./plugins/base", "description": "Базовый набор скилов и хуков" }
+    { "name": "raznaz-base", "source": "./plugins/base", "description": "Base set of skills and hooks" }
   ]
 }
